@@ -1,0 +1,32 @@
+/* 
+** DOM **
+/ -**- Select Element -**- /
+1) getElementById(id)
+2) getElementsByClassName(class)
+3) getElementsByTagName(TagName)
+4) querySelector(#Id, .Class, TagName)
+4) querySelectoraLL(#Id, .Class, TagName)
+/ -**- Manipulation With Element -**- /
+1) innerHTML
+2) textContent
+3) Change Attribute Directly
+4) Change Attribute With Method
+-- getAttribute()
+-- setAttribute()
+5) Element.attributes
+6) Element.hasAttribute
+7) Element.removeAttribute
+/ -**- Create And Append Element -**- /
+1) createElemenet
+2) createTextNode
+3) createAttribute
+4) appendChild
+5) createComment
+/ -**- Deal With Childrens -**- /
+1) children
+2) childNodes
+3) firstChild
+4) lastChild
+5) firstElementChild
+6) lastElementChild
+*/

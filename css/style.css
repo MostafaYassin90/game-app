@@ -1,0 +1,125 @@
+body {
+  font-family: "Comfortaa", cursive;
+  background-color: #272b30;
+}
+
+.games header img {
+  height: 30vh;
+  width: 100%;
+  object-fit: cover;
+}
+
+.my-nav .container {
+  background-color: #3a497b;
+  border-radius: 10px;
+  padding: 10px;
+}
+.my-nav .container .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.my-nav .container .logo img {
+  width: 40px;
+}
+.my-nav .container .logo p {
+  margin: 0;
+  color: #fff;
+  font-size: 20px;
+}
+
+.my-nav .nav-link {
+  color: #fff;
+  font-size: 14px;
+}
+.my-nav .nav-link.active {
+  color: #0d86b9;
+  text-transform: uppercase;
+}
+.my-nav .nav-link:hover {
+  color: #0d86b9;
+}
+
+/* Show Games */
+.show-games {
+  padding: 50px 0;
+}
+.show-games .single-game {
+  background-color: transparent;
+  padding: 10px;
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+.show-games .single-game:hover:hover {
+  transform: scale(1.05);
+}
+.show-games .single-game:hover img {
+    filter: grayscale(0);
+    border-radius: 5px;
+}
+.show-games .single-game img {
+    filter: grayscale(100%);
+    transition: all 0.5s ease-in-out;
+}
+.show-games .single-game .card-body .head h3 {
+  color: #fff;
+}
+.show-games .single-game .card-body .head span  {
+  display: block;
+  padding: 4px 7px;
+  border-radius: 7px;
+  font-size: 12px;
+  color: #fff;
+  background-color: #0d86b9;
+}
+.show-games .single-game .card-body .desc {
+  opacity: 50%;
+  color: #Fff;
+  text-align: center;
+  font-size: 14px;
+}
+.show-games .single-game .card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.show-games .single-game .card-footer .cat {
+  font-size: 12px;
+  background-color: #32383E;
+  padding: 4px;
+  border-radius: 4px;
+  color: #fff;
+  display: block;
+}
+.show-games .single-game .card-footer .op {
+  font-size: 12px;
+  background-color: #32383E;
+  padding: 4px;
+  border-radius: 4px;
+  color: #fff;
+  display: block;
+}
+
+/* -------------------------------------------------- */
+/* Game Details */
+.game-details .top i {
+  cursor: pointer;
+  opacity: 50%;
+  transition: all 0.3s ease-in-out;
+}
+.game-details .top i:hover {
+  opacity: 100%;
+}
+.game-details .content .info p.desc {
+  font-size: 14px;
+  line-height: 1.6;
+}
+.game-details .content .info span {
+  display: inline-block;
+  font-size: 12px;
+  background-color: #0DCAF0;
+  color: #000;
+  padding: 2px 4px;
+  font-weight: 700;
+  border-radius: 7px;
+}

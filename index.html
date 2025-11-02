@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8" />
+    <meta name="description" content="Learning Javascript" />
+    <title>DOM</title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+
+    <section class="games" id="games">
+      <header>
+        <img src="./images/wraper.png" alt="header-image" />
+      </header>
+      <nav class="navbar navbar-expand-lg my-nav">
+        <div class="container">
+          <a class="navbar-brand logo" href="#">
+            <img src="./images/logo-sm.png" alt="logo image" />
+            <p class="m-0">Game Reviews</p>
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#"
+                  >mmorpg</a
+                >
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">shooter</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">sailing</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">permadeath</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">superhero</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#">pixel</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <div class="show-games" id="show-games">
+        <div class="container">
+          <div class="row g-4" id="data-row"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-details py-5 d-none" id="game-details">
+      <div class="container">
+
+        <div class="top d-flex align-items-center justify-content-between">
+          <h2 class="title text-white">Details Game</h2>
+          <i class="fa-solid fa-xmark text-white fs-5" id="close-btn"></i>
+        </div>
+
+        <div class="content mt-5">
+          <div class="row g-4" id="row-game-details">
+
+           
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
